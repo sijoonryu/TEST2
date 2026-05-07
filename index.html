@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexpert — 전문가 인터뷰 플랫폼</title>
+  <meta name="description" content="컨설팅사, PE사, 대기업 전략 조직을 위한 전문가 인터뷰 매칭 플랫폼. 3만+ 검증된 전문가와 72시간 안에 연결됩니다." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================================================ GNB -->
+<header id="gnb">
+  <div class="inner">
+    <a href="#" class="gnb-logo">
+      <div class="gnb-logo-icon">N</div>
+      <span>Nexpert</span>
+    </a>
+
+    <nav>
+      <ul class="gnb-nav">
+        <li><a href="#how-it-works">서비스 소개</a></li>
+        <li><a href="#experts">전문가 네트워크</a></li>
+        <li><a href="#use-cases">사례</a></li>
+        <li><a href="#cta">문의하기</a></li>
+      </ul>
+    </nav>
+
+    <div class="gnb-actions">
+      <a href="#cta" class="btn btn-teal gnb-cta">무료 데모 신청</a>
+      <button id="hamburger-btn" class="gnb-hamburger" aria-label="메뉴">
+        <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="icon-x" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<nav id="mobile-menu">
+  <ul>
+    <li><a href="#how-it-works">서비스 소개</a></li>
+    <li><a href="#experts">전문가 네트워크</a></li>
+    <li><a href="#use-cases">사례</a></li>
+    <li><a href="#cta">문의하기</a></li>
+  </ul>
+  <div class="mobile-cta">
+    <a href="#cta" class="btn btn-teal">무료 데모 신청</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============================================================ HERO -->
+<section id="hero">
+  <div class="hero-dot-grid"></div>
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      전문가 인터뷰 매칭 플랫폼
+    </div>
+
+    <h1 class="hero-headline">
+      <span class="word">필요한</span>
+      <span class="word">인사이트,</span>
+      <span class="word">72시간</span>
+      <span class="word">안에.</span>
+    </h1>
+
+    <p class="hero-sub">
+      국내외 3만+ 현직 전문가 네트워크.<br />
+      검증된 인터뷰 매칭 플랫폼.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="#cta" class="btn btn-teal">
+        무료 데모 신청
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <a href="#experts" class="btn btn-outline-white">전문가 찾아보기</a>
+    </div>
+
+    <div class="hero-social-proof">
+      <div class="hero-stars">
+        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      이미 <strong>50+</strong> 컨설팅사 · PE사가 사용 중
+    </div>
+  </div>
+
+  <!-- Floating Expert Cards -->
+  <div class="hero-cards" id="hero-cards">
+    <div class="hero-card" data-parallax="-6">
+      <div class="hero-card-header">
+        <div class="hero-card-avatar">K.H.</div>
+        <div>
+          <div class="hero-card-name">전 McKinsey 파트너</div>
+          <div class="hero-card-company">헬스케어 · M&A</div>
+        </div>
+      </div>
+      <div class="hero-card-tags">
+        <span class="tag-pill">#헬스케어</span>
+        <span class="tag-pill">#M&A</span>
+      </div>
+    </div>
+
+    <div class="hero-card" data-parallax="-8">
+      <div class="hero-card-header">
+        <div class="hero-card-avatar">J.L.</div>
+        <div>
+          <div class="hero-card-name">삼성전자 전략실 부사장</div>
+          <div class="hero-card-company">반도체 · 공급망</div>
+        </div>
+      </div>
+      <div class="hero-card-tags">
+        <span class="tag-pill">#반도체</span>
+        <span class="tag-pill">#공급망</span>
+      </div>
+    </div>
+
+    <div class="hero-card" data-parallax="6">
+      <div class="hero-card-header">
+        <div class="hero-card-avatar">C.P.</div>
+        <div>
+          <div class="hero-card-name">KKR 포트폴리오 매니저</div>
+          <div class="hero-card-company">PE · Value Creation</div>
+        </div>
+      </div>
+      <div class="hero-card-tags">
+        <span class="tag-pill">#PE</span>
+        <span class="tag-pill">#운영개선</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-fade-bottom"></div>
+</section>
+
+<!-- ============================================================ STATS -->
+<section id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-value">
+          <span class="stat-number" data-target="30" data-suffix="K">0</span>
+          <span class="stat-suffix">+</span>
+        </div>
+        <span class="stat-label">검증 전문가</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <div class="stat-value">
+          <span class="stat-number" data-target="72" data-suffix="">0</span>
+          <span class="stat-suffix">시간</span>
+        </div>
+        <span class="stat-label">평균 매칭 시간</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-value">
+          <span class="stat-number" data-target="95" data-suffix="">0</span>
+          <span class="stat-suffix">%</span>
+        </div>
+        <span class="stat-label">고객 재이용률</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-value">
+          <span class="stat-number" data-target="500" data-suffix="">0</span>
+          <span class="stat-suffix">+</span>
+        </div>
+        <span class="stat-label">완료 프로젝트</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ HOW IT WORKS -->
+<section id="how-it-works">
+  <div class="container">
+    <div class="how-header">
+      <p class="section-tag reveal">How it Works</p>
+      <h2 class="section-title reveal reveal-delay-1">인터뷰까지, 단 3단계</h2>
+      <p class="section-sub reveal reveal-delay-2" style="margin-inline:auto;text-align:center">
+        복잡한 절차 없이 빠르고 간편하게 전문가를 연결합니다.
+      </p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="steps-connector" id="steps-connector"></div>
+
+      <!-- Step 01 -->
+      <div class="step-card reveal">
+        <div class="step-number-wrap">
+          <span>01</span>
+          <div class="step-underline"></div>
+        </div>
+        <div class="step-icon-wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h3 class="step-title">브리핑 제출</h3>
+        <p class="step-desc">프로젝트 목적, 필요한 전문성, 일정 등을 간단히 입력합니다. 5분이면 충분합니다.</p>
+      </div>
+
+      <!-- Step 02 -->
+      <div class="step-card featured reveal reveal-delay-1">
+        <div class="step-featured-label">핵심 단계</div>
+        <div class="step-number-wrap">
+          <span>02</span>
+          <div class="step-underline"></div>
+        </div>
+        <div class="step-icon-wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 class="step-title">전문가 매칭</h3>
+        <p class="step-desc">AI 스크리닝과 전문 팀 검토를 통해 프로젝트에 최적화된 전문가를 선별합니다.</p>
+      </div>
+
+      <!-- Step 03 -->
+      <div class="step-card reveal reveal-delay-2">
+        <div class="step-number-wrap">
+          <span>03</span>
+          <div class="step-underline"></div>
+        </div>
+        <div class="step-icon-wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+        </div>
+        <h3 class="step-title">인터뷰 진행</h3>
+        <p class="step-desc">화상 또는 전화로 유연하게 일정을 잡고 즉시 인터뷰를 시작합니다.</p>
+      </div>
+    </div>
+
+    <div class="steps-cta reveal">
+      <a href="#cta" class="btn btn-navy">지금 시작하기</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ EXPERT PREVIEW -->
+<section id="experts">
+  <div class="experts-header container">
+    <p class="section-tag reveal">Expert Network</p>
+    <h2 class="section-title reveal reveal-delay-1">어떤 전문가를 만날 수 있나요?</h2>
+    <p class="section-sub reveal reveal-delay-2" style="margin-inline:auto;text-align:center">
+      각 산업의 현직 임원, 전직 컨설턴트, PE 전문가까지 — 검증된 인사이트를 제공합니다.
+    </p>
+  </div>
+
+  <div class="marquee-wrap">
+    <div class="marquee-fade marquee-fade-left"></div>
+    <div class="marquee-fade marquee-fade-right"></div>
+
+    <!-- Row 1 -->
+    <div class="marquee-row">
+      <div class="marquee-track" id="track-1">
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">K.H.</div><div class="expert-card-name">전 McKinsey 파트너</div></div><div class="expert-tags"><span class="tag-pill">#헬스케어</span><span class="tag-pill">#M&A</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">J.L.</div><div class="expert-card-name">삼성전자 전략실 부사장</div></div><div class="expert-tags"><span class="tag-pill">#반도체</span><span class="tag-pill">#공급망</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">C.P.</div><div class="expert-card-name">KKR 포트폴리오 매니저</div></div><div class="expert-tags"><span class="tag-pill">#PE</span><span class="tag-pill">#운영개선</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">S.K.</div><div class="expert-card-name">카카오 전략기획팀장</div></div><div class="expert-tags"><span class="tag-pill">#플랫폼</span><span class="tag-pill">#SaaS</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">Y.M.</div><div class="expert-card-name">전 BCG 시니어 파트너</div></div><div class="expert-tags"><span class="tag-pill">#금융</span><span class="tag-pill">#FinTech</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">P.J.</div><div class="expert-card-name">SK하이닉스 사업개발</div></div><div class="expert-tags"><span class="tag-pill">#반도체</span><span class="tag-pill">#M&A</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">H.C.</div><div class="expert-card-name">Bain Capital 디렉터</div></div><div class="expert-tags"><span class="tag-pill">#PE</span><span class="tag-pill">#소비재</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">W.L.</div><div class="expert-card-name">LG에너지솔루션 전략</div></div><div class="expert-tags"><span class="tag-pill">#배터리</span><span class="tag-pill">#ESG</span></div></div>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="marquee-row">
+      <div class="marquee-track-reverse" id="track-2">
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">A.T.</div><div class="expert-card-name">전 Goldman Sachs MD</div></div><div class="expert-tags"><span class="tag-pill">#IB</span><span class="tag-pill">#ECM</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">R.N.</div><div class="expert-card-name">현대차 글로벌사업전략</div></div><div class="expert-tags"><span class="tag-pill">#모빌리티</span><span class="tag-pill">#EV</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">J.S.</div><div class="expert-card-name">전 Roland Berger 파트너</div></div><div class="expert-tags"><span class="tag-pill">#자동차</span><span class="tag-pill">#제조</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">M.K.</div><div class="expert-card-name">Kakao Ventures 대표</div></div><div class="expert-tags"><span class="tag-pill">#스타트업</span><span class="tag-pill">#VC</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">B.H.</div><div class="expert-card-name">전 삼정KPMG 파트너</div></div><div class="expert-tags"><span class="tag-pill">#회계</span><span class="tag-pill">#Deal</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">T.Y.</div><div class="expert-card-name">쿠팡 전략기획 실장</div></div><div class="expert-tags"><span class="tag-pill">#이커머스</span><span class="tag-pill">#물류</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">G.W.</div><div class="expert-card-name">MBK Partners 이사</div></div><div class="expert-tags"><span class="tag-pill">#PE</span><span class="tag-pill">#리테일</span></div></div>
+        <div class="expert-card"><div class="expert-card-header"><div class="expert-card-avatar">E.J.</div><div class="expert-card-name">전 Deloitte 파트너</div></div><div class="expert-tags"><span class="tag-pill">#부동산</span><span class="tag-pill">#인프라</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="experts-link">
+    <a href="#cta">전체 전문가 네트워크 보기 →</a>
+  </div>
+</section>
+
+<!-- ============================================================ USE CASES -->
+<section id="use-cases">
+  <div class="container">
+    <div class="use-cases-header">
+      <p class="section-tag reveal">Use Cases</p>
+      <h2 class="section-title reveal reveal-delay-1">어떤 팀이 사용하나요?</h2>
+    </div>
+
+    <div class="tabs-bar reveal">
+      <div class="tabs-inner">
+        <button class="tab-btn active" data-tab="consulting">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          컨설팅사
+        </button>
+        <button class="tab-btn" data-tab="pe">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          PE사
+        </button>
+        <button class="tab-btn" data-tab="strategy">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          대기업 전략팀
+        </button>
+      </div>
+    </div>
+
+    <!-- Tab: Consulting -->
+    <div class="tab-pane active" id="tab-consulting">
+      <div class="tab-left">
+        <h3 class="tab-headline">딜리버리 속도를 높이는 전문가 네트워크</h3>
+        <p class="tab-desc">실사(Due Diligence) 전 산업 전문가 의견을 빠르게 확보하세요. 클라이언트 미팅 전 현장 인사이트를 검증하고, 가설을 빠르게 검증할 수 있습니다.</p>
+        <ul class="tab-points">
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>평균 48시간 내 전문가 스크리닝 완료</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>인터뷰 가이드 및 녹취록 자동 제공</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>복수 산업 커버리지 (10+ 섹터)</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>팀별 대시보드로 프로젝트 통합 관리</li>
+        </ul>
+      </div>
+      <div class="tab-right">
+        <div class="stat-card"><div class="stat-card-value">67%</div><div class="stat-card-label">평균 리서치 시간 단축</div></div>
+        <div class="mock-ui">
+          <div class="mock-header"><div class="mock-dot mock-dot-red"></div><div class="mock-dot mock-dot-yellow"></div><div class="mock-dot mock-dot-green"></div><div class="mock-bar"></div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:85%"></div><div class="mock-line" style="width:55%"></div></div><div class="mock-badge">매칭됨</div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:70%"></div><div class="mock-line" style="width:45%"></div></div><div class="mock-badge">매칭됨</div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:90%"></div><div class="mock-line" style="width:60%"></div></div><div class="mock-badge">매칭됨</div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:60%"></div><div class="mock-line" style="width:40%"></div></div><div class="mock-badge">매칭됨</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab: PE -->
+    <div class="tab-pane" id="tab-pe">
+      <div class="tab-left">
+        <h3 class="tab-headline">투자 검토를 더 깊고 빠르게</h3>
+        <p class="tab-desc">딜 소싱부터 PMI까지 — 경영진 네트워크 없이도 현장 검증이 가능합니다. 포트폴리오 가치 제고를 위한 운영 전문가까지 연결합니다.</p>
+        <ul class="tab-points">
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>업종별 현직 임원 및 전직 C-level 네트워크</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>NDA 완비 및 법적 컴플라이언스 보장</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>딜 스테이지별 맞춤 전문가 매칭</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>포트폴리오 밸류업 전문가 연결</li>
+        </ul>
+      </div>
+      <div class="tab-right">
+        <div class="stat-card"><div class="stat-card-value">40%</div><div class="stat-card-label">투자 의사결정 기간 단축</div></div>
+        <div class="mock-ui">
+          <div class="mock-header"><div class="mock-dot mock-dot-red"></div><div class="mock-dot mock-dot-yellow"></div><div class="mock-dot mock-dot-green"></div><div class="mock-bar"></div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:80%"></div><div class="mock-line" style="width:50%"></div></div><div class="mock-badge">매칭됨</div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:65%"></div><div class="mock-line" style="width:42%"></div></div><div class="mock-badge">매칭됨</div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:75%"></div><div class="mock-line" style="width:55%"></div></div><div class="mock-badge">매칭됨</div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:55%"></div><div class="mock-line" style="width:38%"></div></div><div class="mock-badge">매칭됨</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab: Strategy -->
+    <div class="tab-pane" id="tab-strategy">
+      <div class="tab-left">
+        <h3 class="tab-headline">신사업 전 현장 검증을 선행하세요</h3>
+        <p class="tab-desc">신규 시장 진출, M&A 검토, 경쟁사 벤치마킹 등 전략 과제에 필요한 현장 인사이트를 빠르게 수집합니다. 외부 컨설팅사 없이 내부에서 직접 리서치가 가능합니다.</p>
+        <ul class="tab-points">
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>글로벌 시장 전문가 포함 (북미, 유럽, 동남아)</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>경쟁사 임원 출신 전문가 네트워크</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>규제 · 정책 전문가 별도 운영</li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>내부 리서치 팀 역량 강화 지원</li>
+        </ul>
+      </div>
+      <div class="tab-right">
+        <div class="stat-card"><div class="stat-card-value">55%</div><div class="stat-card-label">외부 리서치 비용 절감</div></div>
+        <div class="mock-ui">
+          <div class="mock-header"><div class="mock-dot mock-dot-red"></div><div class="mock-dot mock-dot-yellow"></div><div class="mock-dot mock-dot-green"></div><div class="mock-bar"></div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:88%"></div><div class="mock-line" style="width:62%"></div></div><div class="mock-badge">매칭됨</div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:72%"></div><div class="mock-line" style="width:48%"></div></div><div class="mock-badge">매칭됨</div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:80%"></div><div class="mock-line" style="width:52%"></div></div><div class="mock-badge">매칭됨</div></div>
+          <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines"><div class="mock-line" style="width:62%"></div><div class="mock-line" style="width:40%"></div></div><div class="mock-badge">매칭됨</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ INDUSTRIES -->
+<section id="industries">
+  <div class="container">
+    <div class="industries-header">
+      <p class="section-tag reveal">Coverage</p>
+      <h2 class="section-title reveal reveal-delay-1">다루는 산업</h2>
+      <p class="section-sub reveal reveal-delay-2" style="margin-inline:auto;text-align:center">
+        16개 주요 산업에 걸쳐 검증된 전문가 네트워크를 보유합니다.
+      </p>
+    </div>
+    <div class="industries-grid">
+      <div class="industry-tag reveal"><span class="hot-dot"></span>반도체 · 전자<div class="industry-tooltip">전문가 2,840명</div></div>
+      <div class="industry-tag reveal reveal-delay-1"><span class="hot-dot"></span>헬스케어 · 바이오<div class="industry-tooltip">전문가 3,120명</div></div>
+      <div class="industry-tag reveal reveal-delay-2">금융 · 핀테크<div class="industry-tooltip">전문가 2,670명</div></div>
+      <div class="industry-tag reveal reveal-delay-3"><span class="hot-dot"></span>에너지 · ESG<div class="industry-tooltip">전문가 1,890명</div></div>
+      <div class="industry-tag reveal reveal-delay-1">소비재 · 유통<div class="industry-tooltip">전문가 2,210명</div></div>
+      <div class="industry-tag reveal reveal-delay-2">물류 · 공급망<div class="industry-tooltip">전문가 1,760명</div></div>
+      <div class="industry-tag reveal reveal-delay-3"><span class="hot-dot"></span>IT · SaaS<div class="industry-tooltip">전문가 3,450명</div></div>
+      <div class="industry-tag reveal">자동차 · 모빌리티<div class="industry-tooltip">전문가 2,100명</div></div>
+      <div class="industry-tag reveal reveal-delay-1">부동산 · 인프라<div class="industry-tooltip">전문가 1,540명</div></div>
+      <div class="industry-tag reveal reveal-delay-2">미디어 · 엔터<div class="industry-tooltip">전문가 1,320명</div></div>
+      <div class="industry-tag reveal reveal-delay-3">바이오테크<div class="industry-tooltip">전문가 980명</div></div>
+      <div class="industry-tag reveal">제조 · 화학<div class="industry-tooltip">전문가 1,650명</div></div>
+      <div class="industry-tag reveal reveal-delay-1">리테일 · 이커머스<div class="industry-tooltip">전문가 1,870명</div></div>
+      <div class="industry-tag reveal reveal-delay-2">방위 · 항공<div class="industry-tooltip">전문가 720명</div></div>
+      <div class="industry-tag reveal reveal-delay-3">교육 · 에듀테크<div class="industry-tooltip">전문가 890명</div></div>
+      <div class="industry-tag reveal">농업 · 푸드테크<div class="industry-tooltip">전문가 640명</div></div>
+    </div>
+    <p class="industries-note"><span>●</span> 핫 섹터 표시 · 전문가 수는 상시 업데이트</p>
+  </div>
+</section>
+
+<!-- ============================================================ TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="testimonials-header">
+      <p class="section-tag reveal">Testimonials</p>
+      <h2 class="section-title reveal reveal-delay-1">고객들이 말하는 차이</h2>
+    </div>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card reveal">
+        <div class="t-stars">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <div class="t-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <p class="t-text">기존 대비 전문가 섭외 시간이 1/3로 줄었고, 인터뷰 품질도 훨씬 높아졌습니다. 딜리버리 속도에 직접적인 영향을 미쳤습니다.</p>
+        <span class="t-metric">섭외 시간 67% 단축</span>
+        <div class="t-author">
+          <div class="t-avatar">J</div>
+          <div>
+            <div class="t-name">J. Park</div>
+            <div class="t-role">파트너 · 국내 상위 전략 컨설팅사</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="t-stars">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <div class="t-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <p class="t-text">PE 투자 검토 시 특정 업종 전문가를 빠르게 연결해 주는 서비스가 없었는데, Nexpert 덕분에 딜 프로세스가 훨씬 효율적이 됐습니다.</p>
+        <span class="t-metric">의사결정 기간 40% 단축</span>
+        <div class="t-author">
+          <div class="t-avatar">S</div>
+          <div>
+            <div class="t-name">S. Kim</div>
+            <div class="t-role">투자본부 이사 · 중견 PEF 운용사</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="t-stars">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <div class="t-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <p class="t-text">외부 컨설팅사 없이 내부 전략팀에서 직접 현장 리서치가 가능해졌습니다. 비용 절감은 물론이고, 인사이트 품질도 기대 이상이었습니다.</p>
+        <span class="t-metric">외부 리서치 비용 55% 절감</span>
+        <div class="t-author">
+          <div class="t-avatar">H</div>
+          <div>
+            <div class="t-name">H. Lee</div>
+            <div class="t-role">전략기획팀 수석 · 대기업 지주사</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ CTA -->
+<section id="cta">
+  <div class="cta-orb-1"></div>
+  <div class="cta-orb-2"></div>
+  <div class="container">
+    <div class="cta-content">
+      <div class="cta-badge reveal">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        데모 신청 후 48시간 내 연락드립니다
+      </div>
+      <h2 class="cta-title reveal reveal-delay-1">지금 바로 첫 프로젝트를<br />시작하세요</h2>
+      <p class="cta-sub reveal reveal-delay-2">무료 데모에서 실제 전문가 매칭 프로세스를 직접 경험해보세요. 별도의 약정 없이 시작할 수 있습니다.</p>
+      <div class="cta-btns reveal reveal-delay-3">
+        <a href="mailto:contact@nexpert.kr" class="btn btn-white">
+          무료 데모 신청하기
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="tel:+82-02-0000-0000" class="btn btn-outline-white-dark">전화 문의: 02-0000-0000</a>
+      </div>
+      <p class="cta-disclaimer reveal reveal-delay-4">신용카드 불필요 · 초기 비용 없음 · 언제든지 해지 가능</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================ FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <div class="footer-logo-icon">N</div>
+          <span class="footer-brand-name">Nexpert</span>
+        </div>
+        <p class="footer-tagline">컨설팅사, PE사, 대기업 전략 조직을 위한 전문가 인터뷰 매칭 플랫폼.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-btn" aria-label="웹사이트">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          </a>
+          <a href="mailto:contact@nexpert.kr" class="footer-social-btn" aria-label="이메일">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-col-title">서비스</p>
+        <ul class="footer-links">
+          <li><a href="#">서비스 소개</a></li>
+          <li><a href="#">전문가 등록</a></li>
+          <li><a href="#">요금제</a></li>
+          <li><a href="#">API</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-title">회사</p>
+        <ul class="footer-links">
+          <li><a href="#">팀 소개</a></li>
+          <li><a href="#">채용</a></li>
+          <li><a href="#">블로그</a></li>
+          <li><a href="#">파트너십</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-title">법적</p>
+        <ul class="footer-links">
+          <li><a href="#">이용약관</a></li>
+          <li><a href="#">개인정보처리방침</a></li>
+          <li><a href="#">쿠키 설정</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Nexpert Inc. All rights reserved.</p>
+      <p>서울특별시 강남구 테헤란로 · contact@nexpert.kr</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
